@@ -42,65 +42,17 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Humanitec](https://humanitec.com/)**  
-
-  Platform orchestrator focused on building custom Internal Developer Platforms with Score-based workload specifications, environment management, and self-service golden paths.
-
-
-
-- **[Port](https://www.port.io/)**  
-
-  No-code / low-code internal developer portal and software catalog with strong self-service actions, scorecards, and developer experience features.
-
-
-
-- **[Cortex](https://www.cortex.io/)**  
-
-  AI-powered internal developer portal emphasizing service catalogs, scorecards, engineering standards, and operational maturity.
-
-
-
-- **[Roadie](https://roadie.io/)**  
-
-  Managed Backstage platform that removes the operational burden of running and customizing Backstage as a service.
-
-
-
-- **[OpsLevel](https://www.opslevel.com/)**  
-
-  Service catalog and developer portal focused on ownership, maturity scorecards, and production-readiness standards.
-
-
-
-- **[Massdriver](https://www.massdriver.cloud/)**  
-
-  Platform that helps teams define and self-serve infrastructure and application golden paths with strong IaC integration.
-
-
-
-- **[Northflank](https://northflank.com/)**  
-
-  Developer platform for building, deploying, and managing workloads with self-service environments and pipelines.
-
-
-
-- **[Qovery](https://www.qovery.com/)**  
-
-  Internal developer platform oriented toward simplified cloud deployments and self-service environments on top of existing cloud accounts.
-
-
-
-- **[Appvia](https://www.appvia.io/)**  
-
-  Kubernetes-focused platform engineering tools that help organizations deliver secure, self-service golden paths.
-
-
-
-- **[Other IDP & portal platforms](https://humanitec.com/)**  
-
-  Additional commercial offerings that combine developer portals, orchestration, and infrastructure automation for platform teams.
+| Platform | Description | Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Humanitec](https://humanitec.com/)** | Platform orchestrator focused on building custom Internal Developer Platforms with Score-based workload specifications, environment management, and self-service golden paths. | Starts at **$999/month** (Teams plan, up to 15 users); Enterprise tiers scale $40k–$300k/year based on workload deployment units. | **30-day free trial** (full features, no credit card required) + 10-minute online interactive sandbox environment. |
+| **[Port](https://www.port.io/)** | No-code / low-code internal developer portal and software catalog with strong self-service actions, scorecards, and developer experience features. | Starts at **$30/seat/month** (Basic plan, billed annually up to 50 seats); Standard plan at **$40/seat/month** (up to 200 seats). | **Free forever plan**: Includes up to 15 seats (active users), 10,000 entities, core catalog & AI agent features, and community support. |
+| **[Cortex](https://www.cortex.io/)** | AI-powered internal developer portal emphasizing service catalogs, scorecards, engineering standards, and operational maturity. | Starts at **~$75,000–$90,500/year** contract value (based on microservices/entity count & engineering org size). | **14 to 30-day proof-of-concept free trial** upon demo request with full access to service catalog and scorecards. |
+| **[Roadie](https://roadie.io/)** | Managed Backstage platform that removes the operational burden of running and customizing Backstage as a service. | Starts at **$24/contributing developer/month** (Teams plan for 50–150 devs; non-coding catalog viewers log in free). | **30-day free trial** for managed SaaS; **Free forever tier** on Roadie Local (self-hosted) for teams with <15 contributing users. |
+| **[OpsLevel](https://www.opslevel.com/)** | Service catalog and developer portal focused on ownership, maturity scorecards, and production-readiness standards. | Starts at **~$350–$600/developer/year** (~$29–$50/dev/month, based on developer seats). | **30-day free trial** with full platform capabilities and integrations (no credit card required upfront). |
+| **[Massdriver](https://www.massdriver.cloud/)** | Platform that helps teams define and self-serve infrastructure and application golden paths with strong IaC integration. | Starts at **$999/month** (Business plan per 15 seats, billed annually; price breaks available after 60 seats). | **Free trial** (no credit card required) + **30-day self-hosted trial license** for enterprise proof-of-concept evaluations. |
+| **[Northflank](https://northflank.com/)** | Developer platform for building, deploying, and managing workloads with self-service environments and pipelines. | Starts at **$2.21–$2.71/month** (compute rates: $0.01667/vCPU/hr, $0.00833/GB RAM/hr, $0.15/GB storage/month). | **Free forever Developer Sandbox plan**: Up to 2 micro-services, 2 cron/background jobs, and 1 addon (database/storage). |
+| **[Qovery](https://www.qovery.com/)** | Internal developer platform oriented toward simplified cloud deployments and self-service environments on top of existing cloud accounts. | Starts at **~$299–$899/month** (Team plan with 10 users, 100 environments, and 5,000 deployment minutes included). | **14-day full-feature free trial**: No credit card required, unlimited AI agents, 100 environments, and 5,000 deployment minutes. |
+| **[Appvia](https://www.appvia.io/)** | Kubernetes-focused platform engineering tools that help organizations deliver secure, self-service golden paths. | Starts at **$0.035/vCPU/hour** for managed cluster nodes beyond free allowance (or £120/unit/year enterprise license). | **Free forever plan**: Up to 8 vCPUs across cluster nodes (no end date); 30-day enterprise trial up to 3 clusters / 50 vCPUs. |
 
 
 
